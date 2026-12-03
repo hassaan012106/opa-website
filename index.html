@@ -1,0 +1,174 @@
+
+<!DOCTYPE html>
+<html lang="ur" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>پاکستانی خبریں</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Nastaliq+Urdu:wght@400;700&display=swap" rel="stylesheet">
+
+  <style>
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      min-height: 100vh;
+      background: #f4f0e7;
+      font-family: 'Noto Nastaliq Urdu', serif;
+      padding: 25px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+    }
+
+    header {
+      text-align: center;
+      margin-bottom: 30px;
+    }
+
+    h1 {
+      font-size: 42px;
+      color: #174e3a;
+      margin: 0 0 10px;
+      font-weight: 700;
+    }
+
+    header p {
+      font-size: 21px;
+      color: #52645a;
+      margin: 0;
+    }
+
+    .buttons {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 18px;
+      width: 100%;
+      max-width: 1050px;
+    }
+
+    .btn {
+      min-height: 105px;
+      padding: 15px 10px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      text-decoration: none;
+      color: white;
+      background: #174e3a;
+      border-radius: 15px;
+      font-size: 25px;
+      font-weight: 700;
+      line-height: 1.9;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.12);
+      transition: 0.2s;
+    }
+
+    .btn:hover {
+      background: #246c50;
+      transform: translateY(-3px);
+    }
+
+    .youtube {
+      background: #b52e28;
+    }
+
+    .youtube:hover {
+      background: #d33b32;
+    }
+
+    footer {
+      margin-top: 30px;
+      font-size: 17px;
+      color: #52645a;
+      text-align: center;
+    }
+
+    @media (max-width: 750px) {
+      .buttons {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+      }
+
+      h1 {
+        font-size: 32px;
+      }
+
+      .btn {
+        font-size: 21px;
+        min-height: 90px;
+      }
+    }
+
+    @media (max-width: 420px) {
+      body {
+        padding: 15px;
+      }
+
+      .buttons {
+        grid-template-columns: 1fr;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <header>
+    <h1>پاکستانی خبریں</h1>
+    <p>آپ کی پسندیدہ خبریں اور چینلز</p>
+  </header>
+
+  <main class="buttons">
+
+    <a class="btn" href="https://dailykashmirtimes.com.pk/"
+       target="_blank" rel="noopener noreferrer">
+      ڈیلی کشمیر ٹائمز
+    </a>
+
+    <a class="btn" href="https://jang.com.pk/"
+       target="_blank" rel="noopener noreferrer">
+      روزنامہ جنگ
+    </a>
+
+    <a class="btn" href="https://www.express.com.pk/"
+       target="_blank" rel="noopener noreferrer">
+      روزنامہ ایکسپریس
+    </a>
+
+    <a class="btn" href="https://dailyausaf.com/"
+       target="_blank" rel="noopener noreferrer">
+      روزنامہ اوصاف
+    </a>
+
+    <a class="btn" href="https://www.nawaiwaqt.com.pk/"
+       target="_blank" rel="noopener noreferrer">
+      نوائے وقت
+    </a>
+
+    <a class="btn youtube"
+       href="https://www.youtube.com/channel/UCE2oY4S4wOu6WofU2YbfWsw"
+       target="_blank" rel="noopener noreferrer">
+      یوٹیوب چینل نمبر ۱
+    </a>
+
+    <a class="btn youtube"
+       href="https://www.youtube.com/channel/UCct5L-DaVYK8UtmqGU8gJtw"
+       target="_blank" rel="noopener noreferrer">
+      یوٹیوب چینل نمبر ۲
+    </a>
+
+  </main>
+
+  <footer>
+    آپ کا خیر مقدم ہے ❤️
+  </footer>
+
+</body>
+</html>
